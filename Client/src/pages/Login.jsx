@@ -24,7 +24,7 @@ const Login = () => {
     return (
     <div className="login-container">
   <div className="login-card">
-    <h2 className="login-title" >Zerodha Clone</h2>
+    <h2 className="login-title" >Trading Platform</h2>
     <input className="input-field" type="text" placeholder="Email"  onChange={(e) => setEmail(e.target.value)}  />
     <input className="input-field" type="password" placeholder="Password" onChange={(e) => setPassword(e.target.value)}  />
     <button className="btn-primary" onClick={handleSubmit}>Login</button>

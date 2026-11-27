@@ -80,7 +80,7 @@ const Dashboard = () => {
     return (
         <div className="dashboard">
             <div className="navbar">
-                <h1>Zerodha Clone</h1>
+                <h1>Trading Platform</h1>
                 <div className="navbar-right">
                     <span className="balance">₹{user?.balance}</span>
                     <button className="btn-logout" onClick={() => { dispatch(logout()); navigate("/login") }}>Logout</button>
